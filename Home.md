@@ -43,4 +43,7 @@ The  PHP codes of the NouTiket e-ticketing system is fully operational and can b
 
       -> Collection of ticket after prior booking. The customer is expected to save the e-ticket on his/her mobile. The e-ticket is an html file which can be saved on any mobile devices. It displays details such as the date and time to be served, identification number(ID) of the ticket, counter number of the branch, the username of the customer and the branch name.
 
+**Demo:**
+Client portal:
+https://www.youtube.com/watch?v=jE4qNNGLIb4&feature=youtu.be
 
